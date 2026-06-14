@@ -1,0 +1,10 @@
+/* index.css - Cleared default template overrides to allow full-width bootstrap styles from app.min.css to load. */
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #f4f7f8;
+}
+#root {
+  width: 100%;
+  max-width: 100%;
+}
